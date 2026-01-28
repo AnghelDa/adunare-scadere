@@ -1,0 +1,17 @@
+{
+  "name": "adunare_scadere",
+  "version": "1.0.0",
+  "description": "Genereaza adunari si scaderi",
+  "license": "ISC",
+  "author": "DAnghel",
+  "type": "commonjs",
+  "default": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist"
+  },
+  "dependencies": {
+    "parcel": "^2.16.3"
+  },
+  "devDependencies": {}
+}
