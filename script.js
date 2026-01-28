@@ -211,9 +211,3 @@ const stopAnimation = function () {
   cancelAnimationFrame(animationFrameID);
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 };
-
-const newFeature = function () {
-  console.log('Welcome to the application!');
-};
-
-newFeature();
